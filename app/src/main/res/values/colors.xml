@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Mesh25's neo palette, so the two apps read as siblings. -->
+    <color name="bg">#FF14161A</color>
+    <color name="accent">#FFA3E635</color>
+</resources>

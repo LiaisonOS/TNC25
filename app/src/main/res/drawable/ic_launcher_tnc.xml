@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Simple placeholder launcher icon: orange antenna on dark, LiaisonOS colors. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="#101010"
+        android:pathData="M4,4 h40 a4,4 0 0 1 4,4 v32 a4,4 0 0 1 -4,4 h-40 a-4,-4 0 0 1 -4,-4 v-32 a4,4 0 0 1 4,-4 z"/>
+    <path android:fillColor="#A3E635"
+        android:pathData="M22.5,14 h3 v26 h-3 z"/>
+    <path android:fillColor="#A3E635"
+        android:pathData="M24,6 l12,10 -2,2.4 -10,-8.4 -10,8.4 -2,-2.4 z"/>
+    <path android:strokeColor="#A3E635" android:strokeWidth="2" android:fillColor="#00000000"
+        android:pathData="M12,26 a12,12 0 0 1 0,-14 M36,26 a12,12 0 0 0 0,-14"/>
+</vector>
