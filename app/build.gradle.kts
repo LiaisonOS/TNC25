@@ -4,6 +4,11 @@ plugins {
     id("org.jetbrains.kotlin.plugin.compose")
 }
 
+// APK file name: TNC25-release.apk instead of Gradle's generic app-release.apk.
+base {
+    archivesName.set("TNC25")
+}
+
 android {
     namespace = "com.liaisonos.tnc25"
     compileSdk = 35
@@ -14,7 +19,7 @@ android {
         minSdk = 26
         targetSdk = 35
         versionCode = 1
-        versionName = "0.1"
+        versionName = "1.0"
 
         ndk {
             // Same target as the Mesh25 station APK.
