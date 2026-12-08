@@ -12,7 +12,9 @@ similar USB audio interface that uses CM108-style HID PTT (e.g. AIOC).
 ## Features
 
 - AFSK **300** bd (1600/1800 Hz, HF), **1200** bd (1200/2200 Hz, VHF/UHF) and
-  **9600** bd G3RUH modems, straight from the Dire Wolf 1.8.1 DSP core
+  **9600** bd G3RUH modems, straight from the Dire Wolf 1.8.1 DSP core.
+  1200 bd is validated on the air with a DigiRig Lite; 300 and 9600 pass
+  loopback testing but have not been RF-validated yet
 - KISS/TCP server on `127.0.0.1:8001` — compatible with
   [Mesh25](https://github.com/LiaisonOS/Mesh25-Android), APRSdroid, Woad and
   anything else that speaks TCP KISS
